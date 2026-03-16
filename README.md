@@ -4,7 +4,7 @@ Este repositorio contiene la implementación de un flujo de trabajo (Workflow) a
 
 El objetivo principal de este proyecto es demostrar la separación entre la **Ingeniería Positiva** (el código que cumple el objetivo de negocio) y la **Ingeniería Negativa** (la infraestructura subyacente que maneja reintentos, dependencias y asegura que el sistema pueda "fallar exitosamente").
 
-## 📋 Descripción del Proyecto
+##  Descripción del Proyecto
 
 El script implementa un pipeline ETL (Extract, Transform, Load) básico consumiendo una API pública de pruebas. Utiliza la sintaxis moderna de Prefect 2.x (mediante los decoradores `@flow` y `@task`) para orquestar y monitorear la ejecución de cada fase.
 
